@@ -78,7 +78,7 @@ MATCHES_CACHE_DIR = CACHE_DIR / "matches"
 PLOTS_DIR = CACHE_DIR / "plots"
 
 API_BASE = "https://api.opendota.com/api"
-API_KEY = "d34a0a4e-db4f-4021-a1ed-3b6051851b14"
+API_KEY = ""
 
 ANALYSIS_MODE = os.getenv("DOTA_ANALYSIS_MODE", "full")
 OFFROLE_SUMMARY_SIDE = os.getenv("DOTA_OFFROLE_SUMMARY_SIDE", "ally")
